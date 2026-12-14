@@ -29,3 +29,4 @@ pnpm typecheck && pnpm test && pnpm build
 
 Copy `apps/*/.env.example` to `.env.local` for local settings. Never commit `.env` files
 or any secret; the LiveKit API secret never reaches the frontend.
+"# DBS-Enterprise-Connect-Frontend" 
