@@ -1,0 +1,12 @@
+/* Emerald / Ivory theme mapped onto Ionic colour variables */
+:root {
+  --ion-color-primary: #0a5e4e;
+  --ion-color-primary-rgb: 10, 94, 78;
+  --ion-color-primary-contrast: #f2ede1;
+  --ion-color-primary-contrast-rgb: 242, 237, 225;
+  --ion-color-primary-shade: #093b33;
+  --ion-color-primary-tint: #237060;
+  --ion-color-secondary: #d8c08a;
+  --ion-background-color: #f2ede1;
+  --ion-text-color: #071b1e;
+}

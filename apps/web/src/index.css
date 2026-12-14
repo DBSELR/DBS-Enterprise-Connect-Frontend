@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Emerald / Ivory theme (master prompt palette) */
+@theme {
+  --color-emerald-brand: #0a5e4e;
+  --color-emerald-deep: #093b33;
+  --color-gold: #d8c08a;
+  --color-ivory: #f2ede1;
+  --color-teal-ink: #103f46;
+  --color-night: #071b1e;
+}
+
+:root {
+  --background: var(--color-ivory);
+  --foreground: var(--color-night);
+  --primary: var(--color-emerald-brand);
+  --primary-foreground: var(--color-ivory);
+  --accent: var(--color-gold);
+}
+
+.dark {
+  --background: var(--color-night);
+  --foreground: var(--color-ivory);
+  --primary: var(--color-gold);
+  --primary-foreground: var(--color-night);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
