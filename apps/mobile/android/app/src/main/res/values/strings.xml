@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Enterprise Connect</string>
+    <string name="title_activity_main">Enterprise Connect</string>
+    <string name="package_name">com.dbselr.enterpriseconnect</string>
+    <string name="custom_url_scheme">com.dbselr.enterpriseconnect</string>
+</resources>

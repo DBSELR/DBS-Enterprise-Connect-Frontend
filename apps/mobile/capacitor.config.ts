@@ -1,8 +1,8 @@
 import type { CapacitorConfig } from "@capacitor/cli";
 
-// appId is a placeholder until the company's bundle identifier is decided.
+// Must match the bundle ID registered with Apple and Firebase.
 const config: CapacitorConfig = {
-  appId: "com.example.enterpriseconnect",
+  appId: "com.dbselr.enterpriseconnect",
   appName: "Enterprise Connect",
   webDir: "dist",
 };

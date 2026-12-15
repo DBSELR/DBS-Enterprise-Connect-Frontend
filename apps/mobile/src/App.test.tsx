@@ -1,9 +1,9 @@
-import { render } from "@testing-library/react";
+import { render, screen } from "@testing-library/react";
 import { expect, test } from "vitest";
 
 import { App } from "./App";
 
-test("renders the application name in the toolbar", () => {
-  const { container } = render(<App />);
-  expect(container.querySelector("ion-title")?.textContent).toBe("Enterprise Connect");
+test("starts on the sign-in screen", () => {
+  render(<App />);
+  expect(screen.getByText("Sign in and register this phone")).toBeTruthy();
 });

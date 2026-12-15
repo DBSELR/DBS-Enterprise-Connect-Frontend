@@ -1,21 +1,25 @@
 import { APP_NAME } from "@ec/core";
-import { IonApp, IonContent, IonHeader, IonTitle, IonToolbar, setupIonicReact } from "@ionic/react";
+import { IonApp, setupIonicReact } from "@ionic/react";
+import { useState } from "react";
 
 import "@ionic/react/css/core.css";
+import "@ionic/react/css/structure.css";
+import "@ionic/react/css/typography.css";
 import "./theme.css";
+import { CallPage } from "./pages/CallPage";
+import { LoginPage } from "./pages/LoginPage";
 
 setupIonicReact();
 
-/** Mobile shell. Screens are added phase by phase with real API integration. */
+/**
+ * Phase 0 test app: sign in and register for call pushes, then place calls and read
+ * the native timing log. Incoming calls ring through CallKit / Android Telecom, not here.
+ */
 export function App() {
+  const [me, setMe] = useState<string | null>(null);
   return (
-    <IonApp>
-      <IonHeader>
-        <IonToolbar color="primary">
-          <IonTitle>{APP_NAME}</IonTitle>
-        </IonToolbar>
-      </IonHeader>
-      <IonContent />
+    <IonApp aria-label={APP_NAME}>
+      {me ? <CallPage me={me} /> : <LoginPage onDone={setMe} />}
     </IonApp>
   );
 }

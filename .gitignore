@@ -11,3 +11,6 @@ coverage/
 apps/mobile/ios/App/Pods/
 apps/mobile/android/.gradle/
 apps/mobile/android/app/build/
+*.tsbuildinfo
+native/capacitor-ec-call/android/build/
+native/capacitor-ec-call/android/.gradle/

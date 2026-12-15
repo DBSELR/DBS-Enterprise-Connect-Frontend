@@ -1,0 +1,17 @@
+{
+  "name": "capacitor-ec-call",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Enterprise Connect native calling: PushKit + CallKit on iOS, FCM + Core-Telecom on Android, LiveKit audio",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "files": ["src", "android/src", "android/build.gradle", "ios/Sources", "Package.swift"],
+  "capacitor": {
+    "ios": { "src": "ios" },
+    "android": { "src": "android" }
+  },
+  "scripts": { "typecheck": "tsc --noEmit" },
+  "peerDependencies": { "@capacitor/core": "^9.2.0" },
+  "devDependencies": { "@capacitor/core": "^9.2.0", "typescript": "~5.7.2" }
+}
