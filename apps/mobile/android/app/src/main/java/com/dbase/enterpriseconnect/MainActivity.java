@@ -1,4 +1,4 @@
-package com.dbselr.enterpriseconnect;
+package com.dbase.enterpriseconnect;
 
 import android.os.Bundle;
 import androidx.activity.EdgeToEdge;

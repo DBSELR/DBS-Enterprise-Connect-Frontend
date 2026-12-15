@@ -25,7 +25,7 @@ Phones on 4G must reach the API and LiveKit over TLS.
    - `POC_API_HOST=poc.<company domain>`, `POC_LIVEKIT_HOST=livekit.<company domain>`
    - `EC_LIVEKIT_URL=wss://livekit.<company domain>`
    - `EC_APNS_KEY_P8` = contents of the `AuthKey_XXXXXXXXXX.p8` file,
-     `EC_APNS_KEY_ID`, `EC_APNS_TEAM_ID`, `EC_APNS_BUNDLE_ID=<bundle id>`
+     `EC_APNS_KEY_ID`, `EC_APNS_TEAM_ID`, `EC_APNS_BUNDLE_ID=com.dbase.enterpriseconnect`
    - `EC_FCM_SERVICE_ACCOUNT_JSON` = the Firebase service-account JSON on one line
    Never commit this file.
 5. Start the stack (`compose.poc.yaml` adds TLS and LiveKit), run migrations, create
@@ -45,7 +45,7 @@ Phones on 4G must reach the API and LiveKit over TLS.
 
 ## 2. Bundle ID
 
-The projects use `com.dbselr.enterpriseconnect`. If yours differs, change `appId` in
+The projects use `com.dbase.enterpriseconnect` (confirmed by SIVA). To change it later, edit `appId` in
 `apps/mobile/capacitor.config.ts`, then in Android `applicationId`/`namespace`
 (`android/app/build.gradle`) and the package folder, and in Xcode the bundle identifier.
 It must be identical in Apple, Firebase and `EC_APNS_BUNDLE_ID`.
